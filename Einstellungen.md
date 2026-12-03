@@ -10,6 +10,8 @@ WordPress-Menü **MGD Tools, MichaThemeV5**. Dort gibt es drei Reiter:
 | Lizenzen | Lizenzcode für das Theme eintragen und prüfen |
 | Info | Versionen, Theme einrichten, Einstellungen wiederherstellen |
 
+Oben rechts im dunklen Kopf wählst du **Automatisch**, **Hell** oder **Dunkel**. Das gilt nur für diese Verwaltungsseiten, nicht für deinen Shop.
+
 ## Ohne Plugin
 
 **Design, Customizer**. Beispiel: Gruppe **Farben** für Akzentfarbe und Hell/Dunkel.
