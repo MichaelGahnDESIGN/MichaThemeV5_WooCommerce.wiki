@@ -8,15 +8,15 @@ Du brauchst: WordPress ab 6.4, PHP ab 8.1, WooCommerce ab 8.0.
 
 | Datei | Wofür |
 |---|---|
-| `michatheme-v5-plugin-2.5.0.zip` | **Empfohlen.** Begleit-Plugin, das Theme ist mit dabei. |
-| `michatheme-v5-woocommerce-2.5.0.zip` | Nur das Theme. |
+| `michatheme-v5-plugin-2.5.1.zip` | **Empfohlen.** Begleit-Plugin, das Theme ist mit dabei. |
+| `michatheme-v5-woocommerce-2.5.1.zip` | Nur das Theme. |
 
-Beide liegen im [Release v2.5.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_WooCommerce/releases/tag/v2.5.0).
+Beide liegen im [Release v2.5.1](https://github.com/MichaelGahnDESIGN/MichaThemeV5_WooCommerce/releases/tag/v2.5.1).
 
 Zu jeder ZIP-Datei gibt es eine Datei mit der Endung `.sha256` (Prüfsumme). So prüfst du auf dem Mac im Terminal, ob die Datei unverändert ist:
 
 ```
-shasum -a 256 -c michatheme-v5-plugin-2.5.0.zip.sha256
+shasum -a 256 -c michatheme-v5-plugin-2.5.1.zip.sha256
 ```
 
 Es muss `OK` erscheinen.
