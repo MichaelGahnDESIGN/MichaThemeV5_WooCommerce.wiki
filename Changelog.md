@@ -4,6 +4,7 @@ Die vollständige Liste steht im Repo: https://github.com/MichaelGahnDESIGN/Mich
 
 Kurz:
 
+- **2.4.1:** Neue Karte „Konto“: Website mit deinem Kundenkonto verbinden (Baukasten 1.20.2).
 - **2.3.0:** Neuer gemeinsamer MGD-Baukasten (1.18).
 - **2.2.0:** Baukasten 1.17: Updates, Weitere Plugins und Lizenz-Anzeige erneuert.
 - **2.1.4:** Das Plugin prüft bei der Lizenz jetzt auch das Shopsystem.
